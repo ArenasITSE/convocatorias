@@ -125,6 +125,82 @@ const convocatorias = [
             url:"assets/ANEXO CONVOCATORIA PROMOCION ASOCIADO B.pdf"
         }
     ]
+},
+
+{
+    titulo: 'CONVOCATORIA DEL VERANO DE LA INVESTIGACIÓN CIENTÍFICA Y TECNOLÓGICA DEL PACÍFICO 2026',
+
+    estado: "Cerrada",
+
+    fecha: '10 de Marzo, 2026',
+
+    periodo: 'Hasta el 13 de Marzo de 2026',
+
+    departamento: 'Subdirección Académica - Consejero Técnico del Programa Delfín',
+
+    descripcion: `
+        Este programa de movilidad estudiantil está dirigido a jóvenes a partir de sexto semestre con talento y vocación por la ciencia, humanidades, tecnología, innovación y la creación artística y cultural, 
+        quienes, gracias a la experiencia personal y académica adquirida, optan por integrar la investigación en su formación profesional y continuar con estudios de posgrado.
+        El objetivo fundamental es contribuir a la formación de capital intelectual de alto nivel académico, que en el corto plazo contribuya al desarrollo regional, nacional e internacional.
+        Los estudiantes seleccionados se incorporarán a proyectos de investigación de su interés, bajo la asesoría de reconocidos investigadores, 
+        en una estancia académica de 7 (siete) semanas en Instituciones de Educación Superior o Centros de Investigación en los países que integran el Programa.
+    `,
+
+
+    pdfs:[
+        {
+            nombre:"Ver Convocatoria",
+            url:"assets/CONVOCATORIA VERANO DELFIN 2026.pdf"
+        },
+        
+    ]
+},
+
+{
+    titulo: 'Estímulo al Desempeño del Personal Docente de los Institutos Tecnológicos Descentralizados 2026 (PEDD 2026)',
+
+    estado: "Cerrada",
+
+    fecha: '27 de Febrero, 2026',
+
+    periodo: '16 de Marzo al 17 de abril, 2026',
+
+    departamento: 'Subdirección Académica de Investigación e Inovación / Departamento de Desarrollo Académico',
+
+    descripcion: `
+        El Tecnológico Nacional de México (TecNM), por medio de la Dirección de Institutos Tecnológicos Descentralizados, 
+        con la finalidad de impulsar y conocer las actividades sustantivas desarrolladas por el profesorado, convocan
+        al profesorado del Instituto Tecnológico Superior de Escárcega que se encuentra actualmente desempeñando actividades de docencia, investigación y desarrollo tecnológico, vinculación y gestión académica, que cumpla con lo dispuesto en las Condiciones Específicas de trabajo de la institución, a participar en el Programa de Estímulo al Desempeño Docente de los Institutos Tecnológicos Descentralizados 2026 (PEDD 2026).
+    `,
+
+
+    pdfs:[
+        {
+            nombre:"Ver Convocatoria",
+            url:"assets/CONVOCATORIA_PEDD-2026.pdf"
+        },
+        {
+            nombre:"Circular",
+            url:"assets/CIRCULAR_DEL_PEDD-2026.pdf"
+        },
+        {
+            nombre:"Lineamientos PEDD 2026",
+            url:"assets/LINEAMIENTO_GENERAL_PEDD-2026.pdf"
+        },
+        {
+            nombre:"Sistema de evaluación 2026",
+            url:"assets/SISTEMA_DE_EVALUACION_PEDD-2026.pdf"
+        },
+        {
+            nombre:"Formatos",
+            url:"assets/FORMATOS_PEDD-2026.pdf"
+        },
+        {
+            nombre:"Formatos PEDD 2026",
+            url:"assets/Formatos.zip"
+        },
+        
+    ]
 }
 ];
 
