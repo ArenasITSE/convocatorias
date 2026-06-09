@@ -20,7 +20,7 @@ const convocatorias = [
 
     dictamen:{
         nombre:"Dictamen de la Comisión Dictaminadora",
-        url:"assets/dictamen_asociado_a.pdf"
+        url:"assets/DICTAMEN_DE_COMISION_DICTAMINADORA.pdf"
     },
 
     pdfs:[
